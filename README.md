@@ -1,16 +1,23 @@
 # PDF FREE
 
 Aplicativo Android para listar, visualizar e gerenciar os arquivos PDF salvos no celular.
-Projeto desenvolvido para a disciplina de Ciência de Dados (Faculdade).
 
-[![Baixar APK](https://img.shields.io/badge/Baixar-APK%20v1.0-E53935?style=for-the-badge&logo=android&logoColor=white)](https://github.com/AndreyRodriguesPantoja/pdf-free/releases/latest/download/app-debug.apk)
+<p align="center">
+  <a href="https://github.com/AndreyRodriguesPantoja/pdf-free/releases/latest/download/app-debug.apk">
+    <img src="imagens/download.png" alt="Baixar APK" width="70" />
+    &nbsp;&nbsp;
+    <img src="imagens/android.png" alt="Android" width="70" />
+    <br />
+    <b>Baixar PDF FREE (APK)</b>
+  </a>
+</p>
 
 Clique no botão acima para baixar o aplicativo direto no celular.
 Ou acesse a [página de releases](https://github.com/AndreyRodriguesPantoja/pdf-free/releases) para ver todas as versões.
 
 ## Como instalar no celular
 
-1. Baixe o arquivo `app-debug.apk` pelo botão acima.
+1. Baixe o arquivo `free-pdf.apk` pelo botão acima.
 2. Abra o arquivo no celular. Se aparecer um aviso, permita a instalação para o navegador ou gerenciador de arquivos (**Configurações → Instalar apps desconhecidos**).
 3. Ao abrir o PDF FREE, toque em **Conceder acesso** e ligue a permissão **Permitir gerenciamento de todos os arquivos**.
 
