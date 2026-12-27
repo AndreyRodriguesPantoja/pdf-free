@@ -4,9 +4,9 @@ Aplicativo Android para listar, visualizar e gerenciar os arquivos PDF salvos no
 
 <p align="center">
   <a href="https://github.com/AndreyRodriguesPantoja/pdf-free/releases/latest/download/free-pdf.apk">
-    <img src="imagens/download.png" width="70" />
+    <img src="imagens/download.png" alt="Baixar" width="70" />
     &nbsp;&nbsp;
-    <img src="imagens/android.png" width="70" />
+    <img src="imagens/android.png" alt="Android" width="70" />
     <br />
     <b>Baixar PDF FREE (APK)</b>
   </a>
